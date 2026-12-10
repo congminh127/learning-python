@@ -1,0 +1,52 @@
+[
+    {
+        "student_full_name": "Nguyễn Công Minh",
+        "student_id": "07032008",
+        "DoB": "07/03/2008",
+        "gender": "Nam",
+        "student_number": 22,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "vat_li": 8.8,
+                    "hoa_hoc": 9.5,
+                    "sinh_hoc": 9.8,
+                    "tin_hoc": 8.0,
+                    "ngu_Van": 5.8,
+                    "lch_su": 8.5,
+                    "ngoai_Ngu": 8.8,
+                    "giao_duc_quoc_phong_va_an_ninh": 8.0
+                },
+                "school_year": "2025-2026",
+                "semester": "HK01"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Toi Là Một Người Lạ",
+        "student_id": "07032008",
+        "DoB": "07/03/2008",
+        "gender": "Chưa rõ",
+        "student_number": 23,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "vat_li": 8.8,
+                    "hoa_hoc": 9.5,
+                    "sinh_hoc": 9.8,
+                    "tin_hoc": 8.0,
+                    "ngu_Van": 5.8,
+                    "lch_su": 8.5,
+                    "ngoai_Ngu": 8.8,
+                    "giao_duc_quoc_phong_va_an_ninh": 8.0
+                },
+                "school_year": "2025-2026",
+                "semester": "HK01"
+            }
+        ]
+    }
+]

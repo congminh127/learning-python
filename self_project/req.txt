@@ -1,0 +1,7 @@
+lib requirement:
+PyQt6
+pandas
+openpyxl
+xlrd
+matplotlib
+scikit-learn
