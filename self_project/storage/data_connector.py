@@ -15,8 +15,10 @@ class DataConnector:
         self.account_path = self.base_path / "dataset" / "accounts.json"
         self.student_score_path = self.base_path / "dataset" / "student_score.json"
         # Nạp toàn bộ dữ liệu từ file JSON lên RAM ngay khi khởi tạo qua READ_json
-        self.accounts = JsonFactory.read_json(self.account_path, Account)
-        self.students = JsonFactory.read_json(self.student_score_path, Student)
+        self.accounts = JsonFactory.read_json(self.account_path,
+                                              Account)
+        self.students = JsonFactory.read_json(self.student_score_path,
+                                              Student)
 
     # hàm login
     def login(self, username, password):
@@ -72,7 +74,9 @@ class DataConnector:
         return True
 
     # module 3: thêm điểm (phần này khác update score và là bổ trợ cho add student)
+
     # nếu đã có học sinh mói rồi thì phải add điểm cho nó
+
     def add_score(self, student_id, student_score):
         # 1 gọt ngay cái student_id
         clean_id = str(student_id).strip()
@@ -99,6 +103,7 @@ class DataConnector:
         return False
 
     # modulde 4: sửa điểm cho mấy thằng em(này key)
+
     def update_score(self, student_id, semester, school_year, subject, new_score):
         # 1 gọt mấy thk e biến cái
         clean_id = str(student_id).strip()
@@ -113,16 +118,16 @@ class DataConnector:
         except ValueError:
             return False
         # 3 vòng kiểm tra
-        for student in self.students: # chạy hết student trong students.py
-            if str(student.student_id).strip() == clean_id: # Kiểm tra nếu khớp id
-                #4 Khớp thi:
-                for sc in student.scores:   # chạy từ score trong score.py
+        for student in self.students:  # chạy hết student trong students.py
+            if str(student.student_id).strip() == clean_id:  # Kiểm tra nếu khớp id
+                # 4 Khớp thi:
+                for sc in student.scores:  # chạy từ score trong score.py
                     if (
                             sc.semester.strip().upper() == clean_sem
                             and
                             sc.school_year.strip() == clean_year
-                    ): # kì học và năm học hợp lệ (đã co bản điểm)
-                        if clean_subject in sc.score: # Nếu như đã có điểm môn hc đó.
+                    ):  # kì học và năm học hợp lệ (đã co bản điểm)
+                        if clean_subject in sc.score:  # Nếu như đã có điểm môn hc đó.
                             sc.score[clean_subject] = new_score
                             # cú pháp(Self).dict[key]=value
                             # ép key của dict vào value
@@ -130,6 +135,7 @@ class DataConnector:
                             JsonFactory.write_json(self.student_score_path, self.students)
                             return True
         return False
+
     # module 5: Bay màu
     def delete_student(self, student_id):
         # 1 lại gọt dcm
@@ -139,28 +145,16 @@ class DataConnector:
             # Nếu có:
             if str(student.student_id).strip() == clean_id:
                 self.students.remove(student)
-                #ngược lại với append, remove là xóa cái phần từ đó ra khỏi bộ nhớ
+                # ngược lại với append, remove là xóa cái phần từ đó ra khỏi bộ nhớ
                 JsonFactory.write_json(self.student_score_path, self.students)
                 # kêu thk e jsonFactory làm nhiệm vụ
                 return True
         return False
 
 
-
-
 # test nhe
 if __name__ == "__main__":
     dc = DataConnector()
-
-    # 1. Đúc lại 2 tài khoản với mật khẩu đã băm SHA-256
-    acc1 = Account("giao vien",
-                   Account.hash_password("123"),
-                   "teacher")
-    acc2 = Account("Nguyễn Công Minh",
-                   Account.hash_password("123"),
-                   "student")
-    acc2.student_id = "07032008"
-    JsonFactory.write_json(dc.account_path, [acc1, acc2])
 
     # 2. Nạp lại dữ liệu mới từ file lên RAM và test đăng nhập
 
@@ -178,7 +172,7 @@ if __name__ == "__main__":
                    "07032008",
                    "12A6",
                    "22",
-                   "KhongTonTai"]:
+                   "shit bruh"]:
             ket_qua = dc.search_student(kw)
             print(f"\nTừ khóa '{kw}' -> {len(ket_qua)} kết quả:")
             for st in ket_qua:
@@ -190,17 +184,20 @@ if __name__ == "__main__":
         # 3.2 test thêm học sinh mới
     New_student = (Student
                    ("Nguyễn Công Test",
-                          "K264111426",
-                          "01/01/2008",
-                          "Nam",
-                          12,
-                          "12A6"
-                          ))
+                    "K264111426",
+                    "01/01/2008",
+                    "Nam",
+                    12,
+                    "12A6"
+                    ))
 
     print(dc.add_new_student(New_student))
     # 3.3 Test thêm bảng điểm
     diem_hk1 = Score(
-        score={"toan": 9.0, "vat_li": 8.5, "tin_hoc": 9.5},
+        score={"toan": 9.0,
+               "vat_li": 8.5,
+               "tin_hoc": 9.5
+               },
         school_year="2025-2026",
         semester="HK01"
     )
@@ -214,5 +211,5 @@ if __name__ == "__main__":
                           "toan",
                           10.0)
           )
-    print(dc.delete_student("K264111426")
-          )
+# print(dc.delete_student("K264111426"))
+    
