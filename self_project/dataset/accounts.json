@@ -8,5 +8,225 @@
         "username": "Nguyễn Công Minh",
         "password_hash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
         "role": "student"
+    },
+    {
+        "username": "2303730080",
+        "password_hash": "55edfa8372ceb9f7880be14c7a4d92eb1f9824e759c65e4185eb3d3909a87e64",
+        "role": "student"
+    },
+    {
+        "username": "2303730036",
+        "password_hash": "c6c9c1bee255eb224fc39563f76e7f08a3ba0cd25e7d776bec14305019ddd264",
+        "role": "student"
+    },
+    {
+        "username": "2303730037",
+        "password_hash": "57a578d46df3cf379de445effa6af9f40616e469d207d315b5b70ef53f100a29",
+        "role": "student"
+    },
+    {
+        "username": "2303730038",
+        "password_hash": "609f4964315e54ec2837c3e4935d73ec616f7430579b3780659e1693b0806899",
+        "role": "student"
+    },
+    {
+        "username": "2303730039",
+        "password_hash": "5f00fdd943062fbc4df983952234b638ae3975180dffbfb6f70430a12e5aaf35",
+        "role": "student"
+    },
+    {
+        "username": "2303730040",
+        "password_hash": "04bba3e7f3ada3c0543a4b00f1b9c6758ad6700b00cfb089780ff98cd286ff9b",
+        "role": "student"
+    },
+    {
+        "username": "2303730041",
+        "password_hash": "b6e19a0c7bb7c549946175991ef9acea797838e0d3407de0cc3c7afc1d708dd6",
+        "role": "student"
+    },
+    {
+        "username": "2303730042",
+        "password_hash": "0010b4452acd602e87da1fe6b239c216c65955786bf6c896e3352f2baa7bb7f9",
+        "role": "student"
+    },
+    {
+        "username": "2303730043",
+        "password_hash": "7b43efa7dda7aa6ffd5cf52403ad15b509b5848ddc1d584e89906e151b20f413",
+        "role": "student"
+    },
+    {
+        "username": "2303730044",
+        "password_hash": "1ff10d059942226efaef55811dcf12950338a3efdeece4eed71ebb688a07c78f",
+        "role": "student"
+    },
+    {
+        "username": "2303730045",
+        "password_hash": "7ff0e7fb7c17f7c391f64a76f058808997213a6825c20ec622f4da8f1b32d89e",
+        "role": "student"
+    },
+    {
+        "username": "2303730046",
+        "password_hash": "754a3d8dee067d049caee4b62cfa8c94893191d8988693c923091551394d4d76",
+        "role": "student"
+    },
+    {
+        "username": "2303730047",
+        "password_hash": "d6cc4d6f0ba56f0006291abbfa5ca1662b81f7bb7bcd9ad0c7ca0333cabf5657",
+        "role": "student"
+    },
+    {
+        "username": "2303730048",
+        "password_hash": "81de22c37bed09d95f6055ec5d6c236fffd1393956c898c90c1691fc049abe9e",
+        "role": "student"
+    },
+    {
+        "username": "2303730049",
+        "password_hash": "5cf2fb5d2b294ebc1c66e2a9274095fb68333fc336f632fbb128f0ce2ee530c8",
+        "role": "student"
+    },
+    {
+        "username": "2303730050",
+        "password_hash": "c6c3d434507b022e1621c33c731e5cd33a84acebf1365c17229a0c28cf0223ad",
+        "role": "student"
+    },
+    {
+        "username": "2303730051",
+        "password_hash": "6c2daf1a1d11ea80827766d75613b746d9d12401a9949e34a61bb24ba4778606",
+        "role": "student"
+    },
+    {
+        "username": "2303730052",
+        "password_hash": "6380b6fa0ef79edaf61f00bfa1a76598e449f889e75c3baa74f9fe0994891e57",
+        "role": "student"
+    },
+    {
+        "username": "2303730053",
+        "password_hash": "75b1ad394141db68d42a3c197a3c606ec92f43a7ff5cf8b3a40357fcb2f477f0",
+        "role": "student"
+    },
+    {
+        "username": "2303730054",
+        "password_hash": "c92eb7f326d82df1d68e05a843fe91566ab713a283f037c618bc0ab2b08cd5de",
+        "role": "student"
+    },
+    {
+        "username": "2303730055",
+        "password_hash": "d7d6ccdeb73062b177d9baceaea1ea986b977fbf4d0d0e9da12625eba056c214",
+        "role": "student"
+    },
+    {
+        "username": "2303730056",
+        "password_hash": "68f0a673225b3c0119f9c81facc53c30ed47c7148450a00b672fec23ef228a37",
+        "role": "student"
+    },
+    {
+        "username": "2303730057",
+        "password_hash": "b8354a25c2c5141324a50c06885bccf65c442c14f844907750c84d9275950e70",
+        "role": "student"
+    },
+    {
+        "username": "2303730058",
+        "password_hash": "b1109f7f717edfec6ca92accbc293ef7dacdce16fd0e488b8f120b8642b4cf77",
+        "role": "student"
+    },
+    {
+        "username": "2303730059",
+        "password_hash": "ab1236059a971c528e172158d1bb38a9e6fbbb5e1164922338e418b7e51bba33",
+        "role": "student"
+    },
+    {
+        "username": "2303730060",
+        "password_hash": "ca78a310e45ac35e9992ee89952c80b672e90e412c88985d5ebee102d0af9d27",
+        "role": "student"
+    },
+    {
+        "username": "2303730061",
+        "password_hash": "8f9b7b30c78b2033f1d5fccb29e5d750ffe3fbdbed8c78263c6740117de0f0c1",
+        "role": "student"
+    },
+    {
+        "username": "2303730062",
+        "password_hash": "78a56d3938ed6260baf1170938817aca4c504119402507aea71e27c998dc9bbd",
+        "role": "student"
+    },
+    {
+        "username": "2303730063",
+        "password_hash": "f88e2737cd1ed0366a42459107bb1d8ebedd4e6a010a34ae0cc7a3b561efc6fb",
+        "role": "student"
+    },
+    {
+        "username": "2303730064",
+        "password_hash": "681f2bcced806be728779ce987eaf14ea46ffbbbdad9131e1b8032e5a2c1fd9c",
+        "role": "student"
+    },
+    {
+        "username": "2303730065",
+        "password_hash": "8dbae68f22b4769b720794859de6872b71f8bd4c2071e1937f35544010c9daec",
+        "role": "student"
+    },
+    {
+        "username": "2303730066",
+        "password_hash": "ed31e41171f4dd3249dcb6d78e2370ad25e73e7a1e7c46d5515f421a84c931ff",
+        "role": "student"
+    },
+    {
+        "username": "2303730067",
+        "password_hash": "929fe56d76bbb54cfeb6dfffcafd6c717acd6c4a3094b0cc89b0391157c2491d",
+        "role": "student"
+    },
+    {
+        "username": "2303730069",
+        "password_hash": "876c1bab7c06e0102ea23ea07c6d484ab4f07cbe2a794c65eb355cd793e2e66f",
+        "role": "student"
+    },
+    {
+        "username": "2303730070",
+        "password_hash": "bb3dcdd064b35cf99d6d2c7e7d0df9e0c666d4a5abf75fa90836b56870073909",
+        "role": "student"
+    },
+    {
+        "username": "2303730071",
+        "password_hash": "ec0472a6c3aa30071a51021805d19a65cdacccb267214f331d5fecb24d2e2817",
+        "role": "student"
+    },
+    {
+        "username": "2303730072",
+        "password_hash": "9143975a11aa6712c79e735cf664094f6fe5d2edac99cce62ba47bcd39bba507",
+        "role": "student"
+    },
+    {
+        "username": "2303730073",
+        "password_hash": "e305519385bd6f8a52b1bf556156b285c746b8d55c32dc1a1ffd1ba9a4853280",
+        "role": "student"
+    },
+    {
+        "username": "2303730074",
+        "password_hash": "44d638adef145f526b701dc84423a4c2f37d3b2a37568236b014a96335fdbe6a",
+        "role": "student"
+    },
+    {
+        "username": "2303730075",
+        "password_hash": "49b3749da45846de38b359292893e459f8789f378044f487aaf8cdde232bea15",
+        "role": "student"
+    },
+    {
+        "username": "2303730076",
+        "password_hash": "4a5a29c2fe988bb3312a0f17e3ec808b7be42f9b4b94d4487375adacdd1c7403",
+        "role": "student"
+    },
+    {
+        "username": "2303730077",
+        "password_hash": "5182339cc8ecdbc47b04530a5dede191ee2c3766e9df60e865c65ccc0d0caf49",
+        "role": "student"
+    },
+    {
+        "username": "2303730078",
+        "password_hash": "26d89d2d2848c9de0f6f79ed563ec9f5ac363d47ab1fb584dc3485a940994efc",
+        "role": "student"
+    },
+    {
+        "username": "2303730079",
+        "password_hash": "6ca493663a7e2d089e768292650b2058b2ba2b8590bf8825eee09e4c39b493be",
+        "role": "student"
     }
 ]

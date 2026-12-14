@@ -13,11 +13,7 @@
 
 class Score:
     def __init__(self, score, school_year, semester, ):
-        try:
-            pass
-        except ValueError:
-            raise ValueError('Student number must be an integer')
-            pass
+
         self.school_year = str(school_year).strip()
         self.semester = str(semester)
         # dict(dictionary): là danh sách. khác với list, dict lưu giá trị dưới dạng key:value, list chỉ lưu dưới dạng
@@ -103,4 +99,4 @@ if __name__ == "__main__":
 
     print("Bảng điểm sạch:", bang_diem.score)
     print("GPA:", bang_diem.calculate_gpa())
-# print("Xếp loại:", bang_diem.get_rank())
+

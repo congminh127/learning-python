@@ -1,9 +1,9 @@
 from pathlib import Path
 from self_project.models.Account import Account
 from self_project.models.Score import Score
-
 from self_project.storage.json_factory import JsonFactory
 from self_project.models.Student import Student
+from self_project.storage.excel_service import load_excel
 
 
 class DataConnector:
@@ -137,6 +137,7 @@ class DataConnector:
         return False
 
     # module 5: Bay màu
+
     def delete_student(self, student_id):
         # 1 lại gọt dcm
         clean_id = str(student_id).strip()
@@ -150,6 +151,87 @@ class DataConnector:
                 # kêu thk e jsonFactory làm nhiệm vụ
                 return True
         return False
+
+    # module 6: nhập bảng điểm hàng loạt từ Excel
+    # mục đích của hàm này là nhập điểm excel vào json
+    # thêm tài khoản vào account.jSon
+
+    def import_from_excel(self, excel_path):
+        # đọc file excel ra danh sách dòng
+        # đọc file excel ra danh sách dòng
+        # với mỗi dòng:
+        #     tạo bảng điểm từ 8 môn
+        #     nếu học sinh đã có:
+        #         bỏ bảng điểm cùng kỳ (nếu có)
+        #         thêm bảng điểm mới
+        #     nếu chưa có:
+        #         tạo học sinh mới
+        #     nếu chưa có tài khoản:
+        #         tạo tài khoản
+        # lưu file
+        # trả về số dòng
+
+        records = load_excel(excel_path)
+
+        subject_keys = ["toan", "ly", "hoa", "sinh", "tin", "van", "su", "anh"]
+        # khởi tạo dict để dễ tra
+        students_map = {}
+
+        for s in self.students:
+            students_map[str(s.student_id).strip()] = s
+
+        accounts_map = {}
+        for a in self.accounts:
+            accounts_map[str(a.username).strip()] = a
+
+        for row in records:
+            ma_hs = str(row["student_id"]).strip()
+            school_year = row["school_year"]
+            semester = row["semester"]
+
+            new_score = Score(
+                score={mon: row[mon] for mon in subject_keys},
+                # {mon: row[mon] for mon in subject_keys}
+                #  Nếu như không có mon thì nó sẽ trả về một list điểm không có key
+                # score_dict = {}
+                # for mon in subject_keys:
+                #     score_dict[mon] = row[mon]
+                school_year=school_year,
+                semester=semester
+            )
+            if ma_hs in students_map:
+                # Đã có học sinh -> lọc bỏ kỳ trùng (nếu import lại) rồi nối thêm kỳ mới
+                st = students_map[ma_hs]
+                st.scores = [
+                    sc for sc in st.scores
+                    if not (sc.semester == semester and sc.school_year == school_year)
+                ]
+                st.scores.append(new_score)
+            else:
+                # Học sinh mới -> khởi tạo Student và cấp luôn Account mặc định
+                students_map[ma_hs] = Student(
+                    student_full_name=row["student_full_name"],
+                    student_id=ma_hs,
+                    DoB=row["DoB"],
+                    gender=row["gender"],
+                    student_number=row["student_number"],
+                    class_name=row["class_name"],
+                    scores=[new_score]
+                )
+            # tạo tài khoản mới nếu chưa có
+            if ma_hs not in accounts_map:
+                accounts_map[ma_hs] = Account(
+                    username=ma_hs,
+                    password_hash=Account.hash_password(ma_hs),
+                    role="student"
+                )
+            # Kéo lùi ra thẳng hàng với "for row in records:"
+        self.students = list(students_map.values())
+        self.accounts = list(accounts_map.values())
+        JsonFactory.write_json(self.student_score_path, self.students)
+        JsonFactory.write_json(self.account_path, self.accounts)
+
+        return len(records)
 
 
 # test nhe
@@ -211,5 +293,13 @@ if __name__ == "__main__":
                           "toan",
                           10.0)
           )
-# print(dc.delete_student("K264111426"))
-    
+    # print(dc.delete_student("K264111426"))
+
+    base_path = Path(__file__).resolve().parent.parent
+    excel_path = base_path / "dataset" / "bang_diem_hoc_ky_2025_2026(2).xls"
+    print(dc.import_from_excel(excel_path))
+    records = load_excel(excel_path)
+    print("Số dòng Excel đọc được:", len(records))
+    print("Dòng đầu tiên:", records[0])
+    print("Số HS trên RAM:", len(dc.students))
+    print("File JSON thực tế:", dc.student_score_path)

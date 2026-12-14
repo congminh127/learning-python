@@ -148,3 +148,18 @@ danh_sach_hs = df_loi.to_dict(orient="records")
 print("danh sach hs")
 print(danh_sach_hs)
 # Kết quả: [{'ten': 'Minh', 'toan': 8.5}, {'ten': 'Nam', 'toan': 0.0}]
+#### kĩ thuật quét bản của iloc và loc đ tách dữ liệu ####
+for i in df_clean.iloc[:6].stack():
+    # đi i qua từ 1 - > 6 dòng đầu trong excel
+    text = str(i).strip().lower()
+    # đống gói hết tất cả i qua từng dòng
+    if "học kỳ" in text and "năm học" in text:  # chỉ lấy i thuộc học kì hoặc năm học
+        clean = text.replace(",", " ").replace("-", " ")  # cắt gọt
+        nums = []  # = >> khởi tạo danh sách
+        for tu in clean.split():  # ['học', 'kỳ', '2', 'năm', 'học', '2025', '2026'].
+            if tu.isdigit():
+                nums.append(tu)  # lấy số [2 , 2025 , 2026]
+        semester = f"HK{nums[0]}"
+        # học kì lấy số 2 đầu tiên
+        school_year = f"{nums[1]}-{nums[2]}"
+        # năm học lấy hai số theo thứ tự thứ 1 và

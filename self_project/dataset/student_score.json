@@ -1,7 +1,511 @@
 [
     {
+        "student_full_name": "Đặng Nguyễn Phương Anh",
+        "student_id": "2303730036",
+        "DoB": "23/06/2008",
+        "gender": "Nữ",
+        "student_number": 1,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.3,
+                    "ly": 9.5,
+                    "hoa": 9.3,
+                    "sinh": 10.0,
+                    "tin": 9.8,
+                    "van": 8.0,
+                    "su": 10.0,
+                    "anh": 8.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Đoàn Quốc Bảo",
+        "student_id": "2303730037",
+        "DoB": "20/05/2008",
+        "gender": "Nam",
+        "student_number": 2,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.0,
+                    "ly": 9.3,
+                    "hoa": 10.0,
+                    "sinh": 4.8,
+                    "tin": 7.3,
+                    "van": 5.3,
+                    "su": 8.5,
+                    "anh": 8.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Khánh Diệu",
+        "student_id": "2303730038",
+        "DoB": "19/01/2008",
+        "gender": "Nữ",
+        "student_number": 3,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "ly": 9.0,
+                    "hoa": 9.8,
+                    "sinh": 9.0,
+                    "tin": 7.8,
+                    "van": 6.3,
+                    "su": 6.3,
+                    "anh": 9.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trần Gia Duy",
+        "student_id": "2303730039",
+        "DoB": "01/10/2008",
+        "gender": "Nam",
+        "student_number": 4,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 9.5,
+                    "hoa": 8.0,
+                    "sinh": 9.8,
+                    "tin": 7.5,
+                    "van": 7.8,
+                    "su": 7.3,
+                    "anh": 9.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Hải Đăng",
+        "student_id": "2303730040",
+        "DoB": "10/09/2008",
+        "gender": "Nam",
+        "student_number": 5,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 7.8,
+                    "ly": 9.0,
+                    "hoa": 7.5,
+                    "sinh": 9.8,
+                    "tin": 8.5,
+                    "van": 7.8,
+                    "su": 8.8,
+                    "anh": 7.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Đoàn Vũ Khánh Đoan",
+        "student_id": "2303730041",
+        "DoB": "24/01/2008",
+        "gender": "Nữ",
+        "student_number": 6,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.8,
+                    "ly": 9.3,
+                    "hoa": 8.3,
+                    "sinh": 9.5,
+                    "tin": 9.0,
+                    "van": 8.0,
+                    "su": 9.0,
+                    "anh": 9.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Huỳnh Châu Giang",
+        "student_id": "2303730042",
+        "DoB": "13/02/2008",
+        "gender": "Nữ",
+        "student_number": 7,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.0,
+                    "ly": 8.3,
+                    "hoa": 8.0,
+                    "sinh": 9.0,
+                    "tin": 9.0,
+                    "van": 8.8,
+                    "su": 6.8,
+                    "anh": 7.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trương Ngọc Hải",
+        "student_id": "2303730043",
+        "DoB": "01/09/2008",
+        "gender": "Nam",
+        "student_number": 8,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 9.5,
+                    "hoa": 8.8,
+                    "sinh": 10.0,
+                    "tin": 8.3,
+                    "van": 8.0,
+                    "su": 9.5,
+                    "anh": 8.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Tô Gia Hân",
+        "student_id": "2303730044",
+        "DoB": "28/07/2008",
+        "gender": "Nữ",
+        "student_number": 9,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 7.8,
+                    "hoa": 9.0,
+                    "sinh": 10.0,
+                    "tin": 8.0,
+                    "van": 7.0,
+                    "su": 9.0,
+                    "anh": 8.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Hồ Đức Hiếu",
+        "student_id": "2303730045",
+        "DoB": "30/03/2008",
+        "gender": "Nam",
+        "student_number": 10,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 9.3,
+                    "hoa": 8.0,
+                    "sinh": 9.0,
+                    "tin": 8.8,
+                    "van": 7.0,
+                    "su": 6.8,
+                    "anh": 7.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Hồ Tấn Hùng",
+        "student_id": "2303730046",
+        "DoB": "28/11/2008",
+        "gender": "Nam",
+        "student_number": 11,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.0,
+                    "ly": 9.3,
+                    "hoa": 7.5,
+                    "sinh": 10.0,
+                    "tin": 6.5,
+                    "van": 6.5,
+                    "su": 6.8,
+                    "anh": 8.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Bùi Nguyễn Gia Huy",
+        "student_id": "2303730047",
+        "DoB": "14/05/2008",
+        "gender": "Nam",
+        "student_number": 12,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.8,
+                    "ly": 8.8,
+                    "hoa": 9.5,
+                    "sinh": 9.8,
+                    "tin": 8.0,
+                    "van": 7.3,
+                    "su": 9.0,
+                    "anh": 9.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Ngô Lê Đức Huy",
+        "student_id": "2303730048",
+        "DoB": "07/04/2008",
+        "gender": "Nam",
+        "student_number": 13,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.0,
+                    "ly": 8.5,
+                    "hoa": 5.5,
+                    "sinh": 8.3,
+                    "tin": 7.0,
+                    "van": 6.3,
+                    "su": 7.5,
+                    "anh": 7.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trần Xuân Hưng",
+        "student_id": "2303730049",
+        "DoB": "03/11/2008",
+        "gender": "Nam",
+        "student_number": 14,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.0,
+                    "ly": 7.5,
+                    "hoa": 6.8,
+                    "sinh": 6.8,
+                    "tin": 6.8,
+                    "van": 5.3,
+                    "su": 7.0,
+                    "anh": 5.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Phạm Hoa Khá",
+        "student_id": "2303730050",
+        "DoB": "09/03/2008",
+        "gender": "Nữ",
+        "student_number": 15,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.8,
+                    "ly": 10.0,
+                    "hoa": 10.0,
+                    "sinh": 9.5,
+                    "tin": 9.3,
+                    "van": 7.0,
+                    "su": 9.0,
+                    "anh": 8.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Tấn Khang",
+        "student_id": "2303730051",
+        "DoB": "13/05/2008",
+        "gender": "Nam",
+        "student_number": 16,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.8,
+                    "ly": 9.0,
+                    "hoa": 9.0,
+                    "sinh": 9.5,
+                    "tin": 9.3,
+                    "van": 7.3,
+                    "su": 9.0,
+                    "anh": 7.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Trần Kim Khánh",
+        "student_id": "2303730052",
+        "DoB": "28/12/2008",
+        "gender": "Nữ",
+        "student_number": 17,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "ly": 9.5,
+                    "hoa": 9.3,
+                    "sinh": 9.8,
+                    "tin": 7.8,
+                    "van": 7.5,
+                    "su": 8.3,
+                    "anh": 8.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Đình Đăng Khoa",
+        "student_id": "2303730053",
+        "DoB": "28/11/2008",
+        "gender": "Nam",
+        "student_number": 18,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.0,
+                    "ly": 8.0,
+                    "hoa": 8.0,
+                    "sinh": 10.0,
+                    "tin": 8.3,
+                    "van": 6.3,
+                    "su": 6.8,
+                    "anh": 9.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Phạm Ngọc Khôi",
+        "student_id": "2303730054",
+        "DoB": "04/11/2008",
+        "gender": "Nam",
+        "student_number": 19,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.3,
+                    "ly": 7.0,
+                    "hoa": 8.3,
+                    "sinh": 10.0,
+                    "tin": 8.8,
+                    "van": 7.5,
+                    "su": 9.3,
+                    "anh": 9.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Lê Hoàng Long",
+        "student_id": "2303730055",
+        "DoB": "23/01/2008",
+        "gender": "Nam",
+        "student_number": 20,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 8.3,
+                    "hoa": 8.8,
+                    "sinh": 9.5,
+                    "tin": 9.0,
+                    "van": 7.8,
+                    "su": 9.0,
+                    "anh": 8.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Lê Phước Minh",
+        "student_id": "2303730056",
+        "DoB": "15/12/2008",
+        "gender": "Nam",
+        "student_number": 21,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.0,
+                    "ly": 7.5,
+                    "hoa": 8.3,
+                    "sinh": 9.8,
+                    "tin": 7.8,
+                    "van": 6.8,
+                    "su": 9.5,
+                    "anh": 8.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
         "student_full_name": "Nguyễn Công Minh",
-        "student_id": "07032008",
+        "student_id": "2303730057",
         "DoB": "07/03/2008",
         "gender": "Nam",
         "student_number": 22,
@@ -10,42 +514,544 @@
             {
                 "score": {
                     "toan": 9.5,
-                    "vat_li": 8.8,
-                    "hoa_hoc": 9.5,
-                    "sinh_hoc": 9.8,
-                    "tin_hoc": 8.0,
-                    "ngu_Van": 5.8,
-                    "lch_su": 8.5,
-                    "ngoai_Ngu": 8.8,
-                    "giao_duc_quoc_phong_va_an_ninh": 8.0
+                    "ly": 8.8,
+                    "hoa": 9.5,
+                    "sinh": 9.8,
+                    "tin": 8.0,
+                    "van": 5.8,
+                    "su": 8.5,
+                    "anh": 8.8
                 },
                 "school_year": "2025-2026",
-                "semester": "HK01"
+                "semester": "HK1"
             }
         ]
     },
     {
-        "student_full_name": "Toi Là Một Người Lạ",
-        "student_id": "07032008",
-        "DoB": "07/03/2008",
-        "gender": "Chưa rõ",
+        "student_full_name": "Nguyễn Nhật Minh",
+        "student_id": "2303730058",
+        "DoB": "16/06/2008",
+        "gender": "Nam",
         "student_number": 23,
         "class_name": "12A6",
         "scores": [
             {
                 "score": {
-                    "toan": 9.5,
-                    "vat_li": 8.8,
-                    "hoa_hoc": 9.5,
-                    "sinh_hoc": 9.8,
-                    "tin_hoc": 8.0,
-                    "ngu_Van": 5.8,
-                    "lch_su": 8.5,
-                    "ngoai_Ngu": 8.8,
-                    "giao_duc_quoc_phong_va_an_ninh": 8.0
+                    "toan": 10.0,
+                    "ly": 9.0,
+                    "hoa": 8.3,
+                    "sinh": 9.8,
+                    "tin": 5.0,
+                    "van": 6.3,
+                    "su": 6.5,
+                    "anh": 9.0
                 },
                 "school_year": "2025-2026",
-                "semester": "HK01"
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Dư Dương Trà My",
+        "student_id": "2303730059",
+        "DoB": "02/10/2007",
+        "gender": "Nữ",
+        "student_number": 24,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 9.3,
+                    "hoa": 9.5,
+                    "sinh": 9.8,
+                    "tin": 9.0,
+                    "van": 8.8,
+                    "su": 9.3,
+                    "anh": 7.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Lâm Thanh Ngân",
+        "student_id": "2303730060",
+        "DoB": "18/05/2008",
+        "gender": "Nữ",
+        "student_number": 25,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 8.5,
+                    "hoa": 9.0,
+                    "sinh": 10.0,
+                    "tin": 8.0,
+                    "van": 8.0,
+                    "su": 9.3,
+                    "anh": 5.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trần Băng Ngân",
+        "student_id": "2303730061",
+        "DoB": "22/10/2008",
+        "gender": "Nữ",
+        "student_number": 26,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.0,
+                    "ly": 8.3,
+                    "hoa": 9.5,
+                    "sinh": 9.8,
+                    "tin": 8.5,
+                    "van": 7.8,
+                    "su": 8.0,
+                    "anh": 9.0
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Đồng Thiện Nhân",
+        "student_id": "2303730062",
+        "DoB": "04/05/2008",
+        "gender": "Nam",
+        "student_number": 27,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 10.0,
+                    "ly": 9.5,
+                    "hoa": 8.0,
+                    "sinh": 8.8,
+                    "tin": 7.8,
+                    "van": 8.3,
+                    "su": 10.0,
+                    "anh": 8.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Đoàn Yến Như",
+        "student_id": "2303730063",
+        "DoB": "18/07/2008",
+        "gender": "Nữ",
+        "student_number": 28,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.3,
+                    "ly": 8.0,
+                    "hoa": 9.3,
+                    "sinh": 9.5,
+                    "tin": 9.0,
+                    "van": 7.8,
+                    "su": 8.3,
+                    "anh": 8.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trần Thanh Phong",
+        "student_id": "2303730064",
+        "DoB": "06/03/2008",
+        "gender": "Nam",
+        "student_number": 29,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 5.8,
+                    "hoa": 4.0,
+                    "sinh": 9.8,
+                    "tin": 6.3,
+                    "van": 6.3,
+                    "su": 0.0,
+                    "anh": 8.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Hoàng Phúc",
+        "student_id": "2303730065",
+        "DoB": "14/03/2008",
+        "gender": "Nam",
+        "student_number": 30,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.5,
+                    "ly": 7.3,
+                    "hoa": 7.5,
+                    "sinh": 9.5,
+                    "tin": 7.3,
+                    "van": 6.5,
+                    "su": 7.5,
+                    "anh": 8.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Xuân Quyền",
+        "student_id": "2303730066",
+        "DoB": "21/01/2008",
+        "gender": "Nam",
+        "student_number": 31,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 9.3,
+                    "hoa": 9.5,
+                    "sinh": 10.0,
+                    "tin": 9.3,
+                    "van": 6.8,
+                    "su": 8.8,
+                    "anh": 9.0
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Võ Đại Thành",
+        "student_id": "2303730067",
+        "DoB": "11/08/2008",
+        "gender": "Nam",
+        "student_number": 32,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 10.0,
+                    "hoa": 10.0,
+                    "sinh": 9.5,
+                    "tin": 9.5,
+                    "van": 8.5,
+                    "su": 9.3,
+                    "anh": 8.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trần Nguyễn Công Thịnh",
+        "student_id": "2303730069",
+        "DoB": "06/10/2008",
+        "gender": "Nam",
+        "student_number": 33,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "ly": 9.8,
+                    "hoa": 8.3,
+                    "sinh": 9.0,
+                    "tin": 7.8,
+                    "van": 3.5,
+                    "su": 8.5,
+                    "anh": 8.0
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Anh Thư",
+        "student_id": "2303730070",
+        "DoB": "26/06/2008",
+        "gender": "Nữ",
+        "student_number": 34,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 9.3,
+                    "hoa": 9.8,
+                    "sinh": 10.0,
+                    "tin": 8.5,
+                    "van": 8.0,
+                    "su": 8.5,
+                    "anh": 9.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Bảo Thy",
+        "student_id": "2303730071",
+        "DoB": "04/11/2008",
+        "gender": "Nữ",
+        "student_number": 35,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "ly": 8.5,
+                    "hoa": 9.8,
+                    "sinh": 9.8,
+                    "tin": 9.0,
+                    "van": 5.8,
+                    "su": 8.3,
+                    "anh": 7.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Lê Thanh Trà",
+        "student_id": "2303730072",
+        "DoB": "19/08/2008",
+        "gender": "Nữ",
+        "student_number": 36,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 6.5,
+                    "hoa": 10.0,
+                    "sinh": 10.0,
+                    "tin": 7.3,
+                    "van": 7.8,
+                    "su": 8.3,
+                    "anh": 7.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Dương Nguyễn Huyền Trân",
+        "student_id": "2303730073",
+        "DoB": "24/08/2008",
+        "gender": "Nữ",
+        "student_number": 37,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.3,
+                    "ly": 6.0,
+                    "hoa": 6.5,
+                    "sinh": 8.3,
+                    "tin": 7.8,
+                    "van": 7.8,
+                    "su": 6.8,
+                    "anh": 10.0
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Trần Ngọc Trí",
+        "student_id": "2303730074",
+        "DoB": "12/09/2008",
+        "gender": "Nam",
+        "student_number": 38,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.0,
+                    "ly": 8.0,
+                    "hoa": 8.3,
+                    "sinh": 9.5,
+                    "tin": 7.5,
+                    "van": 7.5,
+                    "su": 7.3,
+                    "anh": 8.2
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn An Triết",
+        "student_id": "2303730075",
+        "DoB": "17/01/2008",
+        "gender": "Nam",
+        "student_number": 39,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 7.0,
+                    "ly": 8.5,
+                    "hoa": 7.3,
+                    "sinh": 9.5,
+                    "tin": 6.8,
+                    "van": 5.5,
+                    "su": 8.0,
+                    "anh": 8.4
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Lê Thanh Trúc",
+        "student_id": "2303730076",
+        "DoB": "19/08/2008",
+        "gender": "Nữ",
+        "student_number": 40,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 6.8,
+                    "hoa": 9.3,
+                    "sinh": 9.5,
+                    "tin": 9.0,
+                    "van": 5.5,
+                    "su": 8.5,
+                    "anh": 8.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Đỗ Minh Tú",
+        "student_id": "2303730077",
+        "DoB": "18/09/2008",
+        "gender": "Nam",
+        "student_number": 41,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.3,
+                    "ly": 8.8,
+                    "hoa": 9.5,
+                    "sinh": 9.8,
+                    "tin": 6.8,
+                    "van": 4.0,
+                    "su": 8.8,
+                    "anh": 8.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Trần Quốc Tuấn",
+        "student_id": "2303730078",
+        "DoB": "01/06/2008",
+        "gender": "Nam",
+        "student_number": 42,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.5,
+                    "ly": 9.5,
+                    "hoa": 9.8,
+                    "sinh": 9.8,
+                    "tin": 9.3,
+                    "van": 6.0,
+                    "su": 9.0,
+                    "anh": 9.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Nguyễn Phạm Thảo Uyên",
+        "student_id": "2303730079",
+        "DoB": "21/10/2008",
+        "gender": "Nữ",
+        "student_number": 43,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 9.3,
+                    "ly": 9.3,
+                    "hoa": 8.5,
+                    "sinh": 10.0,
+                    "tin": 8.8,
+                    "van": 7.3,
+                    "su": 9.5,
+                    "anh": 9.8
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
+            }
+        ]
+    },
+    {
+        "student_full_name": "Phan Thanh Vương",
+        "student_id": "2303730080",
+        "DoB": "08/07/2008",
+        "gender": "Nam",
+        "student_number": 44,
+        "class_name": "12A6",
+        "scores": [
+            {
+                "score": {
+                    "toan": 8.8,
+                    "ly": 7.3,
+                    "hoa": 9.8,
+                    "sinh": 10.0,
+                    "tin": 8.5,
+                    "van": 5.5,
+                    "su": 9.3,
+                    "anh": 9.6
+                },
+                "school_year": "2025-2026",
+                "semester": "HK1"
             }
         ]
     },
