@@ -26,6 +26,7 @@ class Person:
     #đã kết nối hết lại rồi thì nó chỉ lấy mỗi thông tin phần def __init__(self):
     def __str__(self):
         return f"Tên:{self.student_full_name} - Ngày sinh:{self.DoB} - giới tính:{self.gender}"
+
     def to_dict(self):
         return {
             "student_full_name": self.student_full_name,

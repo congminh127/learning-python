@@ -90,7 +90,6 @@ if __name__ == "__main__":
     }
 
     bang_diem = Score(
-
         score=raw_scores,
         school_year="2025-2026",
         semester="HK1"
