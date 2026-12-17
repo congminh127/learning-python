@@ -1,4 +1,8 @@
+import time
 """học hàm đệ quy"""
+
+
+
 # ! Lưu ý quan trọng → chữ đỏ (dễ thấy lỗi/cảnh báo)
 
 
@@ -285,3 +289,79 @@ print("rut gon ki tu", rut_gon("coogaiiitoithuoonggggnayyyhoaaatheomayyyygioo"))
 # TODO  KẾT Luận:              vào đầu tiên; nhưng phải đợi để phần các tầng dưới gửi dữ liệu lên để print
 
 print("rut gon ki tu 2:", rut_gon("ech"))
+
+
+# ? 300 bài đệ quy nâng cao
+# ? ví dụ 1: Đề yêu cầu trả về số Fibonacci thứ n, với dãy bắt đầu từ chỉ số 0:
+# ! Công thức: F(n) = F(n - 1) + F(n - 2)
+def fibonacci(n):
+    try:
+        if n <= 1:
+            return n
+        return fibonacci(n - 1) + fibonacci(n - 2)
+    except ValueError:
+        print("sai")
+
+
+# ?                fib(4)
+# ?            /            \
+# ?         fib(3)         fib(2)
+# ?        /     \         /    \
+# ?     fib(2)  fib(1)  fib(1)  fib(0)
+# ?     /    \
+# ?  fib(1)  fib(0)
+print("siêu cấp test máy", fibonacci(42))
+start = time.perf_counter()
+ket_qua = fibonacci(35)
+end = time.perf_counter()
+
+print(f"Kết quả: {ket_qua}")
+print(f"Thời gian chạy: {end - start:.4f} giây")
+#? Đề bài: chuyển đỗi số nguyên dương int sang mã nhị phân
+def sang_nhi_phan():
+    pass
+#? Lũy thừa nhanh
+def luy_thua_nhanh(x, n):
+    if n == 0:
+        return x
+    if n % 2 == 0:
+        half = luy_thua_nhanh(x, n // 2)
+        return half * half
+    return x * luy_thua_nhanh(x, n - 1)
+# ? tim_max(ds): Tìm số lớn nhất trong list (cấm dùng max(), nhớ lưu max_duoi vào biến 1 lần tránh gọi đệ quy 2 lần!).
+def tim_max(ds: list[int | float]):  # ( này key )
+    if len(ds) == 1:
+        return ds[0]
+    max_con = tim_max(ds[1:])
+    if ds[0] > max_con:
+        return ds[0]
+    return max_con
+# ? tim_vi_tri(ds, x, i=0): Tìm vị trí đầu tiên của x bằng tham số đếm i=0, không thấy trả -1.
+def tim_vi_tri(ds, x, i=0):
+    if len(ds) == 0:
+        return -1
+    if ds[0] == x:
+        return i
+    return tim_vi_tri(ds[1:], x, i + 1)
+def tim_vi_tri_2(ds, x):
+    if len(ds) == 0:
+        return -1
+    if ds[0] == x:
+        return 0
+    vi_tri_con = tim_vi_tri_2(ds[1:], x)
+    if vi_tri_con == -1:
+        return -1
+    return vi_tri_con + 1
+# ? lam_phang(ds): Biến list lồng nhiều tầng [1, [2, [3, 4]], 5] → [1, 2, 3, 4, 5].
+def lam_phang(ds):
+    ket_qua = []
+    for x in ds:
+        if isinstance(x, list):
+            ket_qua.extend(lam_phang(x))  # Đệ quy bóc vỏ rồi nối các phần tử ra
+        else:
+            ket_qua.append(x)  # Không phải list thì nhặt bỏ vô
+    return ket_qua
+
+
+print(lam_phang([1, [2, 3], [4, [5, [6]]]]))
+# Output: [1, 2, 3, 4, 5, 6]
