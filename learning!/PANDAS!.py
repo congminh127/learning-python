@@ -3,12 +3,11 @@ import pandas as pd
 
 print("HỌC PANDAS")
 """là công cụ giúp đọc file excel dưới dạng code của python!"""
-'''# 1 : Series'''
+'''#! 1 : Series'''
 print("=" * 20, "Series", "=" * 20)
 # bảng 1 chiều - 1 cột duy nhất !
 # vd như 45 bạn có 45 cái điểm toán của riêng mình vậy
-diem_toan = pd.Series([8.5, 7.0, 9.2],
-                      )
+diem_toan = pd.Series([8.5, 7.0, 9.2], index=["minh", "nam", "hai"])            
 print(diem_toan + 0.2)
 # Kết quả:
 # 0    8.7
@@ -62,10 +61,10 @@ data_3 = [
     {"ten": "hai", "toan": 5, "van": 8, "li": 3},
     {"ten": "tam", "toan": 9, "van": 2, "li": 7}
 ]
-#
+# ! b) Giả lập bảng điểm đọc từ Excel (header=None)
 df_3 = pd.DataFrame(data_3)
 # a) iloc - lọc interger(số). =========================================> sẽ áp đảo và dùng phần lớn đ tạo ra bd sạch
-# đọc là vậy cho đễ hiêu là iloc[x,y] là gọi ng đứng ở vị tri x ở cột y
+# đọc là vậy cho đễ hiêu là iloc[x,y] là gọi ng đứng ở vị tri x ở cột y theo index gốc 
 
 print(df_3)
 
@@ -106,7 +105,7 @@ print("bảng điêm thô")
 
 print(df_tho)
 # Cắt từ hàng 3 tới hết, và lấy từ cột 0 tới trước cột 4 (bỏ cột Thể dục)
-df_sach = df_tho.iloc[3:, :4].reset_index(drop=True)
+df_sach = df_tho.iloc[2:, :4].reset_index(drop=True)
 
 print("bảng điểm sạch")
 
@@ -149,7 +148,7 @@ print("danh sach hs")
 print(danh_sach_hs)
 # Kết quả: [{'ten': 'Minh', 'toan': 8.5}, {'ten': 'Nam', 'toan': 0.0}]
 #### kĩ thuật quét bản của iloc và loc đ tách dữ liệu ####
-for i in df_clean.iloc[:6].stack():
+for i in df_1.iloc[:6].stack():
     # đi i qua từ 1 - > 6 dòng đầu trong excel
     text = str(i).strip().lower()
     # đống gói hết tất cả i qua từng dòng

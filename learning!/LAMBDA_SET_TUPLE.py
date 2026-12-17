@@ -1,5 +1,4 @@
 '''set · tuple · lambda · sorted()'''
-import numpy as np
 
 print("set · tuple · lambda · sorted()")
 """I.SET"""
